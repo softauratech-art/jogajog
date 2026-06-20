@@ -22,3 +22,4 @@ Open `index.html` in any browser.
 ## Notes
 This is a frontend visual prototype. Backend integration, authentication, payment gateway, notification services, BRTA/external APIs, WhatsApp/calling integrations and database work are not included in these static HTML files.
 # jogajog
+# jogajog
