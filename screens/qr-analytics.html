@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jogajog - Qr Analytics</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+<div class="layout">
+  <div class="phone">
+    <div class="app">
+      <div class="status-bar"><span>9:41</span><span>◔ 5G 100%</span></div><div class="topbar"><a class="icon-btn" href="../index.html">‹</a><div class="title">QR Analytics</div><button class="icon-btn" onclick="toggleDark()">📊</button></div>
+<div class="app-scroll">
+  <div class="content">
+    <div class="chips"><span class="chip active">7 Days</span><span class="chip">30 Days</span><span class="chip">Today</span><span class="chip">Custom</span></div>
+    <div class="section-title"><h2>Scan Performance</h2></div>
+    <div class="chart">
+      <svg viewBox="0 0 320 150" preserveAspectRatio="none">
+        <path d="M0 120 C40 80,60 105,90 70 S145 40,180 82 S250 110,320 40" fill="none" stroke="#087456" stroke-width="5" stroke-linecap="round"/>
+        <path d="M0 150 L0 120 C40 80,60 105,90 70 S145 40,180 82 S250 110,320 40 L320 150 Z" fill="rgba(8,116,86,.12)"/>
+      </svg>
+    </div>
+    <div class="section-title"><h2>Scan History</h2></div>
+    <div class="list">
+      <div class="list-item"><div class="action-icon">🚗</div><div class="main"><h3>Car QR scanned</h3><p>Today · 4:25 PM · Dhaka</p></div></div>
+      <div class="list-item"><div class="action-icon">🏠</div><div class="main"><h3>House Ring scanned</h3><p>Yesterday · 8:10 PM · Gazipur</p></div></div>
+      <div class="list-item"><div class="action-icon">🎒</div><div class="main"><h3>Lost & Found scanned</h3><p>Jun 18 · 1:44 PM · Unknown</p></div></div>
+    </div>
+  </div>
+</div>
+
+      
+<div class="bottom-nav">
+  <a class="nav-item" href="home.html"><span class="nav-icon">⌂</span><span>Home</span></a>
+  <a class="nav-item" href="shop.html"><span class="nav-icon">▣</span><span>Shop</span></a>
+  <a class="nav-item" href="qr-scanner.html"><span class="scan-fab">⌁</span><span>Scan</span></a>
+  <a class="nav-item" href="services.html"><span class="nav-icon">✦</span><span>Services</span></a>
+  <a class="nav-item active" href="profile.html"><span class="nav-icon">●</span><span>Profile</span></a>
+</div>
+
+    </div>
+  </div>
+  <div class="note-panel"><h2>QR Analytics</h2><p>Analytics screen with simple chart, filters, date/time of scans, and basic location display.</p><div class="preview-actions"><a class="btn btn-light" href="../index.html">All Screens</a><button class="btn btn-soft" onclick="toggleDark()">Dark Mode</button></div></div>
+</div>
+
+<script src="../js/app.js"></script>
+</body>
+</html>

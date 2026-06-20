@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jogajog - Admin Qr</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+<div class="admin-layout">
+  <div class="admin-shell">
+    <aside class="sidebar">
+      <div class="brand-badge"><span class="logo-mark">J</span> Jogajog Admin</div>
+      <a class="side-link " href="admin-dashboard.html"><span>◆</span>Dashboard</a><a class="side-link " href="admin-dashboard.html"><span>◆</span>Users</a><a class="side-link " href="admin-dashboard.html"><span>◆</span>Products</a><a class="side-link " href="admin-dashboard.html"><span>◆</span>Orders</a><a class="side-link active" href="admin-dashboard.html"><span>◆</span>QR Activation</a><a class="side-link " href="admin-dashboard.html"><span>◆</span>Security Logs</a><a class="side-link " href="admin-dashboard.html"><span>◆</span>Notifications</a><a class="side-link " href="admin-dashboard.html"><span>◆</span>Reports</a><a class="side-link " href="admin-dashboard.html"><span>◆</span>Coupons</a><a class="side-link " href="admin-dashboard.html"><span>◆</span>Banners</a>
+    </aside>
+    <main class="admin-main">
+<div class="admin-top"><div><h1>QR Activation Management</h1><p style="color:var(--muted);margin:6px 0 0">Generate QR codes, verify serial numbers and manage user activations.</p></div><a class="btn btn-light" href="../index.html">All Screens</a></div>
+<div class="admin-grid">
+  <div class="admin-card"><span>Pending</span><strong>38</strong></div>
+  <div class="admin-card"><span>Active</span><strong>3,790</strong></div>
+  <div class="admin-card"><span>Generated</span><strong>5,200</strong></div>
+  <div class="admin-card"><span>Invalid Attempts</span><strong>12</strong></div>
+</div>
+<div class="card">
+  <div class="section-title"><h2>Recent Activations</h2><button class="btn btn-primary">Generate QR</button></div>
+  <table class="table">
+    <tr><th>Serial</th><th>Type</th><th>User</th><th>Status</th><th>Action</th></tr>
+    <tr><td>JG-CAR-001</td><td>Car QR</td><td>Shahidul</td><td><span class="badge">Active</span></td><td>View</td></tr>
+    <tr><td>JG-HOME-078</td><td>House Ring</td><td>Nadia</td><td><span class="badge red">Pending</span></td><td>Approve</td></tr>
+  </table>
+</div>
+</main>
+  </div>
+</div>
+
+<script src="../js/app.js"></script>
+</body>
+</html>

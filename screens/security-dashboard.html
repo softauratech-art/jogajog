@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jogajog - Security Dashboard</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+<div class="layout">
+  <div class="phone">
+    <div class="app">
+      <div class="status-bar"><span>9:41</span><span>◔ 5G 100%</span></div><div class="topbar"><a class="icon-btn" href="../index.html">‹</a><div class="title">Security</div><button class="icon-btn" onclick="toggleDark()">🛡</button></div>
+<div class="app-scroll">
+  <div class="content">
+    <div class="hero">
+      <span class="pill">Visitor Management</span>
+      <h1>Building entry control</h1>
+      <p>Track visitor photo, destination, time in/out and emergency alerts.</p>
+    </div>
+    <div class="section-title"><h2>Today</h2><a class="view-all" href="visitor-logs.html">View Logs</a></div>
+    <div class="stat-row">
+      <div class="stat"><strong>32</strong><span>Entries</span></div>
+      <div class="stat"><strong>06</strong><span>Inside</span></div>
+      <div class="stat"><strong>01</strong><span>Alert</span></div>
+    </div>
+    <div class="section-title"><h2>Security Actions</h2></div>
+    <div class="cards-2">
+      <a class="card action-card" href="visitor-entry.html"><div class="action-icon">📷</div><div><h3>New Entry</h3><p>Capture visitor photo.</p></div></a>
+      <a class="card action-card" href="visitor-logs.html"><div class="action-icon">📋</div><div><h3>Logs</h3><p>Search history.</p></div></a>
+    </div>
+    <button class="btn btn-danger" style="width:100%;margin-top:16px" onclick="toast('Hold-to-send emergency preview')">Hold to Send Emergency Alert</button>
+  </div>
+</div>
+
+      
+<div class="bottom-nav">
+  <a class="nav-item" href="home.html"><span class="nav-icon">⌂</span><span>Home</span></a>
+  <a class="nav-item" href="shop.html"><span class="nav-icon">▣</span><span>Shop</span></a>
+  <a class="nav-item" href="qr-scanner.html"><span class="scan-fab">⌁</span><span>Scan</span></a>
+  <a class="nav-item active" href="services.html"><span class="nav-icon">✦</span><span>Services</span></a>
+  <a class="nav-item" href="profile.html"><span class="nav-icon">●</span><span>Profile</span></a>
+</div>
+
+    </div>
+  </div>
+  <div class="note-panel"><h2>Security Dashboard</h2><p>Active Security / Visitor Management dashboard for apartments, offices and buildings.</p><div class="preview-actions"><a class="btn btn-light" href="../index.html">All Screens</a><button class="btn btn-soft" onclick="toggleDark()">Dark Mode</button></div></div>
+</div>
+
+<script src="../js/app.js"></script>
+</body>
+</html>
